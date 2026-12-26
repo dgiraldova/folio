@@ -1,0 +1,70 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync, readdirSync, lstatSync } from 'node:fs'
+import { join, dirname } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { execFileSync } from 'node:child_process'
+import { library } from '../skills/folio/references/library.mjs'
+import { tasks } from '../skills/folio/references/tasks.mjs'
+
+const skill = fileURLToPath(new URL('../skills/folio/', import.meta.url))
+const screens = join(skill, 'references', 'screens')
+const originals = [
+  'booking',
+  'checkout',
+  'exhibition',
+  'folioReader',
+  'interval',
+  'landing',
+  'ledger',
+  'nightfall',
+  'pricing',
+  'records',
+  'ticket',
+  'timeUse',
+  'trail',
+]
+
+test('public catalog includes only the approved standalone studies with matching JPEGs', () => {
+  assert.deepEqual(library.map((r) => r.id).sort(), originals)
+  assert.deepEqual(
+    readdirSync(screens).sort(),
+    originals.map((id) => id + '.jpg'),
+  )
+  for (const item of library) {
+    assert.equal(item.url, '')
+    assert.equal(Object.keys(item.screens).length, 1)
+    const [[format, screen]] = Object.entries(item.screens)
+    assert.ok(['Mobile', 'Web'].includes(format))
+    assert.equal(screen.filename, item.id + '.jpg')
+    assert.ok(screen.check.length > 30 && screen.idea.length > 30)
+    const path = join(screens, screen.filename)
+    assert.ok(lstatSync(path).isFile())
+    const bytes = readFileSync(path)
+    assert.equal(bytes.readUInt16BE(0), 0xffd8)
+    assert.equal(bytes.readUInt16BE(bytes.length - 2), 0xffd9)
+  }
+})
+test('search works from outside the repository and yields usable paths for every study', () => {
+  const list = JSON.parse(
+    execFileSync(process.execPath, [join(skill, 'scripts/find.mjs'), '--json', '--all'], {
+      encoding: 'utf8',
+      cwd: dirname(process.execPath),
+    }),
+  )
+  assert.equal(list.length, originals.length)
+  for (const row of list) {
+    assert.equal(row.partial, false)
+    assert.equal(dirname(row.files[row.platform]), screens)
+    assert.ok(lstatSync(row.files[row.platform]).isFile())
+  }
+})
+test('agent links and decision prompts survive a skill-only install', () => {
+  for (const file of ['SKILL.md', 'references/craft.md']) {
+    const path = join(skill, file)
+    for (const [, link] of readFileSync(path, 'utf8').matchAll(/\]\(([^)]+)\)/g))
+      assert.ok(lstatSync(join(dirname(path), link)).isFile(), link)
+  }
+  assert.equal(new Set(tasks.map((t) => t.id)).size, tasks.length)
+  assert.ok(tasks.every((t) => t.question && t.check))
+})

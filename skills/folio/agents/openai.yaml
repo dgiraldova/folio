@@ -1,0 +1,4 @@
+interface:
+  display_name: "Folio"
+  short_description: "Design distinctive UIs and review generic layouts and copy"
+  default_prompt: "Use $folio to review this screen for generic patterns, show where they get in the way and suggest a specific improvement."
