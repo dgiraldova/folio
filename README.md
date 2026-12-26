@@ -2,7 +2,7 @@
 
 A free UI design skill for coding agents. Give it a screen, a brief or a codebase. Folio helps you decide what to show first, try different layouts and catch the generic details that make unrelated products look alike.
 
-[Install](#install) · [Browse 15 studies](#the-studies) · [Read the skill](skills/folio/SKILL.md) · [Product research](studies.md) · [Design sources](reading-list.md) · [MIT License](LICENSE)
+[Install](#install) · [Real products](products.md) · [Find more sources](skills/folio/references/discovery.md) · [Browse 15 studies](#the-studies) · [Read the skill](skills/folio/SKILL.md) · [Product research](studies.md) · [Design sources](reading-list.md) · [MIT License](LICENSE)
 
 <p>
   <img src="skills/folio/references/screens/destination.jpg" width="73%" alt="Headway previewing Victoria Park on the front of a bus and an abbreviated label on its narrower side sign">
@@ -10,6 +10,14 @@ A free UI design skill for coding agents. Give it a screen, a brief or a codebas
 </p>
 
 The front of a bus has room for the full destination. The side sign is 40 columns short. A hiker needs to locate the same pass on a map and an elevation profile. Both designs keep a fixed point of reference as the view changes.
+
+## Start with real products
+
+[Browse the product directory](products.md) for direct links to existing sites, first-party guides and official app listings. Each entry names the task and describes one decision you can inspect. The directory also groups related pages from the same product. Try comparing how [NTS Radio handles discovery](https://www.nts.live/explore) with [its broadcast schedule](https://www.nts.live/schedule).
+
+Ask **“Use $folio to find real examples of booking a time when availability changes. Compare the information people get before choosing. Link the original sources. No mockups.”**
+
+Search the notes offline using `--real`. Opening the original pages requires internet access. The [discovery guide](skills/folio/references/discovery.md) suggests places to look when the index lacks a good match. This collection includes links and original notes only. The illustrated studies are a separate collection of fictional exercises.
 
 ## Install
 
@@ -76,6 +84,11 @@ Try **59, 60 and 61 minutes**. The single fare moves from $9.85 to $10.00 to $10
 Run these commands from a checkout of this repository. Replace `path/to/ui` with a file or directory you intend to inspect.
 
 ```sh
+node skills/folio/scripts/find.mjs --real "booking calendar"
+node skills/folio/scripts/find.mjs --real "arriendo" --web
+node skills/folio/scripts/find.mjs --real "offline" --mobile --json
+node skills/folio/scripts/find.mjs --real "timeline" --desktop
+node skills/folio/scripts/find.mjs --real --all
 node skills/folio/scripts/find.mjs "compare pricing" --web --limit 1
 node skills/folio/scripts/find.mjs "checkout error" --mobile --json
 node skills/folio/scripts/find.mjs "no results" --web
@@ -86,7 +99,7 @@ node skills/folio/scripts/review.mjs path/to/ui
 node --test tests/*.test.mjs
 ```
 
-Search reports missing terms on partial results. The read-only scanner points to source lines and suggests manual checks for vague promises, audience claims, label and focus issues, click targets and transitions. Some wording checks rely on English. Inspect the rendered screen before acting on a flag. Folio cannot determine who made a design or certify accessibility.
+`--real` requires all search terms. Study searches report missing terms on partial results. The read-only scanner points to source lines and suggests manual checks for vague promises, audience claims, label and focus issues, click targets and transitions. Some wording checks rely on English. Inspect the rendered screen before acting on a flag. Folio cannot determine who made a design or certify accessibility.
 
 See the [craft guide](skills/folio/references/craft.md) for practical checks and a worked example. The [source notes](reading-list.md) explain how other design projects informed Folio's approach.
 

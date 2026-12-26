@@ -52,9 +52,13 @@ function index(...fields) {
 }
 
 export function rank(items, query, device = '', strict = true) {
+  const real = items.some((item) => item.real)
   const terms = new Map()
   for (const word of words(query)) {
-    const format = devices.get(word)
+    // In the study catalog desktop is a viewport. Product sources also
+    // include native desktop tools and web repair guides for real phones.
+    const format = real && word === 'desktop' ? 'Desktop'
+      : real && word === 'iphone' ? undefined : devices.get(word)
     if (format) {
       if (device && device !== format) return []
       device = format
@@ -70,8 +74,8 @@ export function rank(items, query, device = '', strict = true) {
   const records = items.map((item) => {
     const name = index(item.name)
     const labels = index(item.category, item.style)
-    const tags = index(item.tags, ...(item.research?.sources ?? []).map((s) => s.product))
-    const prefixes = [item.name, item.category, item.style].flatMap(words)
+    const tags = index(item.title, item.tags, ...(item.research?.sources ?? []).map((s) => s.product))
+    const prefixes = [item.name, item.title, item.category, item.style].flatMap(words)
     if (!item.custom) for (const word of [...name, ...labels, ...tags]) metadata.add(word)
     return { item, name, labels, tags, prefixes }
   })
