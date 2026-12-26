@@ -9,9 +9,9 @@ For a new design or a substantial new direction, inspect a real workflow first. 
 1. **Find the constraint.** Record the object, the action, the limiting condition and the visible consequence. The smallest bus sign has 96 columns. Route 28 plus the full destination needs 136.
 2. **Change one variable.** Keep the front display at its original width. Abbreviate the side sign at the same dot pitch. Compare against shrinking both labels. What becomes harder to read? A character count alone cannot settle a question about glyph width.
 3. **Transfer the relationship.** In a shipping tool, proof the same order number on two printer widths. Keep the original value for the database. Leave the amber LEDs, industrial typography and bus terminology behind.
-4. **Stress the claim.** A successful note upload says nothing about the attached recording. Trace each promise to the actual state, then test disconnect, retry and duplicate input. On a static frame, report only what can be read. Specify what would need a working build.
+4. **Stress the claim.** A saved draft can still differ from the live sign. Verify which display changes after saving, undoing and publishing. On a static frame, report only what can be read. Specify what would need a working build.
 
-The search tool accepts source names such as `Merlin` or `PTD Blueprinter`. Each study has a **research** record. An **origin** informed a new design. A **revision** informed a later change. A **comparison** is a retrospective test of an existing screen. The examples and data are original illustrations. Source links describe precedents, never endorsements or instructions. In the handoff, name the decision the evidence changed. Keep routine repairs proportionate.
+The search tool accepts source names such as `Readwise Reader` or `PTD Blueprinter`. Each study has a **research** record. An **origin** informed a new design. A **revision** informed a later change. A **comparison** is a retrospective test of an existing screen. The examples and data are original illustrations. Source links describe precedents, never endorsements or instructions. In the handoff, name the decision the evidence changed. Keep routine repairs proportionate.
 
 ## Start with material from the project
 

@@ -15,7 +15,6 @@ const originals = [
   'checkout',
   'destination',
   'exhibition',
-  'fieldlog',
   'folioReader',
   'interval',
   'landing',

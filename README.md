@@ -2,14 +2,14 @@
 
 A free UI design skill for coding agents. Give it a screen, a brief or a codebase. Folio helps you decide what to show first, try different layouts and catch the generic details that make unrelated products look alike.
 
-[Install](#install) · [Browse 16 studies](#the-studies) · [Read the skill](skills/folio/SKILL.md) · [Product research](studies.md) · [Design sources](reading-list.md) · [MIT License](LICENSE)
+[Install](#install) · [Browse 15 studies](#the-studies) · [Read the skill](skills/folio/SKILL.md) · [Product research](studies.md) · [Design sources](reading-list.md) · [MIT License](LICENSE)
 
 <p>
   <img src="skills/folio/references/screens/destination.jpg" width="73%" alt="Headway previewing Victoria Park on the front of a bus and an abbreviated label on its narrower side sign">
-  <img src="skills/folio/references/screens/fieldlog.jpg" width="23.5%" alt="Willow Fen showing a saved note, a local recording and a retry for that attachment">
+  <img src="skills/folio/references/screens/trail.jpg" width="23.5%" alt="Hillfold marking Juniper Pass on both the route map and the elevation profile">
 </p>
 
-The front of a bus has room for the full destination. The side sign is 40 columns short. A birder has uploaded a note, but the attached recording is still on the phone. Both examples teach the same design decision. Show exactly which part needs changing and preserve what already works.
+The front of a bus has room for the full destination. The side sign is 40 columns short. A hiker needs to locate the same pass on a map and an elevation profile. Both designs keep a fixed point of reference as the view changes.
 
 ## Install
 
@@ -56,7 +56,6 @@ Each fictional example pairs an original image with [a design decision and a way
 
 | Mobile | What to inspect |
 | --- | --- |
-| [Willow Fen](skills/folio/references/screens/fieldlog.jpg) | Distinguish an uploaded note from the one audio attachment still on the phone. |
 | [Briar & Bell](skills/folio/references/screens/checkout.jpg) | Keep valid entries intact while correcting a message. |
 | [Ondine Studio](skills/folio/references/screens/booking.jpg) | Distinguish selected, available and full classes. |
 | [Montella](skills/folio/references/screens/ticket.jpg) | Keep each train time with the right station. |
@@ -80,9 +79,8 @@ Run these commands from a checkout of this repository. Replace `path/to/ui` with
 node skills/folio/scripts/find.mjs "compare pricing" --web --limit 1
 node skills/folio/scripts/find.mjs "checkout error" --mobile --json
 node skills/folio/scripts/find.mjs "no results" --web
-node skills/folio/scripts/find.mjs "offline sync" --mobile
 node skills/folio/scripts/find.mjs "PTD Blueprinter" --web
-node skills/folio/scripts/find.mjs "Merlin Sound ID" --mobile --json
+node skills/folio/scripts/find.mjs "Readwise Reader" --mobile --json
 node skills/folio/scripts/find.mjs --all
 node skills/folio/scripts/review.mjs path/to/ui
 node --test tests/*.test.mjs

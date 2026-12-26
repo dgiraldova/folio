@@ -92,18 +92,6 @@ Unlimited trips alone could not justify the old savings claim. The fictional pas
 
 **Check** — Both cost $10 at 60 minutes. Check 59 and 61 minutes, then verify the 75-minute fare of $12.25 and the $2.25 saving. Match the action to the selected fare.
 
-### [Willow Fen](skills/folio/references/screens/fieldlog.jpg) · Mobile
-
-Separate a saved observation from its audio attachment. The kingfisher note uploaded. Its clip is still on the phone. Offer a retry only for that file.
-
-- [eBird Mobile](https://support.ebird.org/en/support/solutions/articles/48000957940-enter-sightings-with-ebird-mobile) — A checklist can be stored on a phone without being submitted to an account.
-- [iNaturalist](https://help.inaturalist.org/en/support/solutions/articles/151000192921-how-to-make-an-observation) — An observation can be saved before it is uploaded to the community.
-- [Merlin Sound ID](https://support.ebird.org/en/support/solutions/articles/48001185783-sound-id) — Merlin shows the time and frequency pattern of a recording in a spectrogram.
-
-The landscape and portraits gave no clue which attachment failed. The synthetic spectrogram represents the affected file. In an expense app, retry the receipt image without resubmitting the claim.
-
-**Check** — Identify the queued duck and uploaded heron without color. Retry the kingfisher audio twice. Verify one remote clip, three notes and no second heron upload.
-
 ## Retrospective comparisons
 
 These examples were evaluated against real products after the original design. The images were retained.

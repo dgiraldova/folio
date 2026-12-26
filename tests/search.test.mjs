@@ -138,11 +138,8 @@ test('the local catalogue exposes expected categories and variants', () => {
     ['mobile timer', 'Timer'],
     ['web no results', 'Search'],
     ['empty state filters', 'Search'],
-    ['mobile offline sync', 'Sync'],
-    ['retry failed upload', 'Sync'],
     ['PTD Blueprinter', 'Editor'],
     ['destination sign', 'Editor'],
-    ['Merlin Sound ID', 'Sync'],
     ['Readwise Reader', 'Reading'],
     ['Capital Bikeshare', 'Pricing'],
   ]) {
@@ -156,7 +153,7 @@ test('the local catalogue exposes expected categories and variants', () => {
 
 test('a source search distinguishes later comparisons from sources used during design', () => {
   for (const [source, name, kind] of [
-    ['Merlin Sound ID', 'Willow Fen', 'revision'],
+    ['Readwise Reader', 'Alder Press', 'revision'],
     ['Typographics', 'Faltwerk', 'comparison'],
     ['PTD Blueprinter', 'Headway', 'origin'],
   ]) {

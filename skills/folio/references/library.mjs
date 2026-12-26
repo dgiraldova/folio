@@ -410,43 +410,6 @@ export const library = [
     }
   },
   {
-    "id": "fieldlog",
-    "name": "Willow Fen",
-    "category": "Sync",
-    "style": "Utility",
-    "url": "",
-    "tags": "offline sync synchronization reconnect retry failed upload local saved queued error recovery field notes observations journal birding wildlife attachment audio recording spectrogram",
-    "screens": {
-      "Mobile": {
-        "filename": "fieldlog.jpg",
-        "idea": "Separate a saved observation from its audio attachment. The kingfisher note uploaded. Its clip is still on the phone. Offer a retry only for that file.",
-        "check": "Identify the queued duck and uploaded heron without color. Retry the kingfisher audio twice. Verify one remote clip, three notes and no second heron upload."
-      }
-    },
-    "paper": "#eee2c9",
-    "research": {
-      "kind": "revision",
-      "sources": [
-        {
-          "product": "eBird Mobile",
-          "url": "https://support.ebird.org/en/support/solutions/articles/48000957940-enter-sightings-with-ebird-mobile",
-          "observed": "A checklist can be stored on a phone without being submitted to an account."
-        },
-        {
-          "product": "iNaturalist",
-          "url": "https://help.inaturalist.org/en/support/solutions/articles/151000192921-how-to-make-an-observation",
-          "observed": "An observation can be saved before it is uploaded to the community."
-        },
-        {
-          "product": "Merlin Sound ID",
-          "url": "https://support.ebird.org/en/support/solutions/articles/48001185783-sound-id",
-          "observed": "Merlin shows the time and frequency pattern of a recording in a spectrogram."
-        }
-      ],
-      "transfer": "The landscape and portraits gave no clue which attachment failed. The synthetic spectrogram represents the affected file. In an expense app, retry the receipt image without resubmitting the claim."
-    }
-  },
-  {
     "id": "destination",
     "name": "Headway",
     "category": "Editor",
