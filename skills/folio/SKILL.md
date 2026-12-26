@@ -1,5 +1,6 @@
 ---
 name: folio
+license: MIT
 description: Design, build, refine or critique web and mobile interfaces using original visual references. Use for art direction, Folio briefs, UI reviews, or requests to improve generic AI-looking layouts and copy. Evaluate design quality without inferring authorship.
 ---
 

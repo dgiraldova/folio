@@ -2,7 +2,7 @@
 
 A free UI design skill for coding agents. Give it a screen, a brief or a codebase. Folio helps you decide what to show first, try different layouts and catch the generic details that make unrelated products look alike.
 
-[Install](#install) · [Browse 13 studies](#the-studies) · [Read the skill](skills/folio/SKILL.md) · [Design sources](reading-list.md)
+[Install](#install) · [Browse 15 studies](#the-studies) · [Read the skill](skills/folio/SKILL.md) · [Design sources](reading-list.md) · [MIT License](LICENSE)
 
 <p>
   <img src="skills/folio/references/screens/landing.jpg" width="73%" alt="Rookpress workshop page pairing a linocut print with session availability and the price to reserve a seat">
@@ -25,7 +25,7 @@ Or use the [Skills CLI](https://github.com/vercel-labs/skills) from your project
 npx skills add dgiraldova/folio --skill folio
 ```
 
-For a manual install, [download the repository](https://github.com/dgiraldova/folio/archive/refs/heads/main.zip) and copy the entire [skills/folio](skills/folio) folder to your agent's skills directory. In a Codex project, the result should be `.agents/skills/folio/SKILL.md`, with `agents/`, `references/` and `scripts/` beside it. Keep any customized copy separate.
+For a manual install, [download the latest skill ZIP](https://github.com/dgiraldova/folio/releases/latest/download/folio.zip) and extract its `folio/` folder to your agent's skills directory. In a Codex project, the result should be `.agents/skills/folio/SKILL.md`, with `LICENSE`, `agents/`, `references/` and `scripts/` beside it. Keep any customized copy separate.
 
 The instructions and images need no build step or API key. The optional search and review scripts use only Node.js 22+ built-ins. They run locally. Your agent's own service and data settings still apply.
 
@@ -46,6 +46,7 @@ Each fictional example pairs an original image with [a design decision and a way
 
 | Web | What to inspect |
 | --- | --- |
+| [Parallax](skills/folio/references/screens/availability.jpg) | Preview three available lenses at a nearby branch while preserving every other filter. |
 | [Pedalfinch](skills/folio/references/screens/pricing.jpg) | Compare one bike ride with a day pass, including the unlock fee. |
 | [Rookpress](skills/folio/references/screens/landing.jpg) | Show the result of a workshop next to available dates. |
 | [Sprigbook](skills/folio/references/screens/ledger.jpg) | Reconcile a monthly chart with transactions. |
@@ -54,6 +55,7 @@ Each fictional example pairs an original image with [a design decision and a way
 
 | Mobile | What to inspect |
 | --- | --- |
+| [Willow Fen](skills/folio/references/screens/fieldlog.jpg) | Reassure a birder that every sighting is saved and show which upload needs a retry. |
 | [Briar & Bell](skills/folio/references/screens/checkout.jpg) | Keep valid entries intact while correcting a message. |
 | [Ondine Studio](skills/folio/references/screens/booking.jpg) | Distinguish selected, available and full classes. |
 | [Montella](skills/folio/references/screens/ticket.jpg) | Keep each train time with the right station. |
@@ -76,6 +78,8 @@ Run these commands from a checkout of this repository. Replace `path/to/ui` with
 ```sh
 node skills/folio/scripts/find.mjs "compare pricing" --web --limit 1
 node skills/folio/scripts/find.mjs "checkout error" --mobile --json
+node skills/folio/scripts/find.mjs "no results" --web
+node skills/folio/scripts/find.mjs "offline sync" --mobile
 node skills/folio/scripts/find.mjs --all
 node skills/folio/scripts/review.mjs path/to/ui
 node --test tests/*.test.mjs
@@ -85,6 +89,6 @@ Search reports missing terms on partial results. The read-only scanner points to
 
 See the [craft guide](skills/folio/references/craft.md) for practical checks and a worked example. The [source notes](reading-list.md) explain how ten design projects informed Folio's approach.
 
-## Use
+## License
 
-Folio is [free for anyone to install and use](USAGE.md). The studies are fictional. The other design skills are credited in the source notes and are not required for installation.
+The [MIT License](LICENSE) covers Folio and its original studies. See the [usage notes](USAGE.md) for the scope. The other design skills are credited in the source notes and are optional.

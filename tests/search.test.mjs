@@ -136,6 +136,10 @@ test('the local catalogue exposes expected categories and variants', () => {
     ['mobile booking', 'Booking'],
     ['landing page', 'Landing page'],
     ['mobile timer', 'Timer'],
+    ['web no results', 'Search'],
+    ['empty state filters', 'Search'],
+    ['mobile offline sync', 'Sync'],
+    ['retry failed upload', 'Sync'],
   ]) {
     const [first] = rank(library, query)
     assert.equal(first?.item.category, category, query)

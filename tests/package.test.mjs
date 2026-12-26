@@ -10,9 +10,11 @@ import { tasks } from '../skills/folio/references/tasks.mjs'
 const skill = fileURLToPath(new URL('../skills/folio/', import.meta.url))
 const screens = join(skill, 'references', 'screens')
 const originals = [
+  'availability',
   'booking',
   'checkout',
   'exhibition',
+  'fieldlog',
   'folioReader',
   'interval',
   'landing',
@@ -24,6 +26,14 @@ const originals = [
   'timeUse',
   'trail',
 ]
+
+test('the standalone skill ships with the repository MIT license', () => {
+  const license = readFileSync(new URL('../LICENSE', import.meta.url), 'utf8')
+  assert.match(license, /^MIT License\n/)
+  assert.match(license, /Copyright \(c\) 2026 dgiraldova/)
+  assert.equal(readFileSync(join(skill, 'LICENSE'), 'utf8'), license)
+  assert.match(readFileSync(join(skill, 'SKILL.md'), 'utf8'), /^license: MIT$/m)
+})
 
 test('public catalog includes only the approved standalone studies with matching JPEGs', () => {
   assert.deepEqual(library.map((r) => r.id).sort(), originals)

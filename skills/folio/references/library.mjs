@@ -203,5 +203,37 @@ export const library = [
       }
     },
     "paper": "#eee8d9"
+  },
+  {
+    "id": "availability",
+    "name": "Parallax",
+    "category": "Search",
+    "style": "Utility",
+    "url": "",
+    "tags": "search no results zero matches empty state filters availability location recovery catalog alternatives preview camera lens rental dates inventory pickup",
+    "screens": {
+      "Web": {
+        "filename": "availability.jpg",
+        "idea": "Keep Shoreditch selected at zero matches. Preview the three Hackney lenses and the extra travel distance before asking the renter to switch branches.",
+        "check": "Switch to Hackney. Keep 12–14 June, PL mount, full frame and the £90 daily cap. Check that the three-day totals are £195, £240 and £270. Switch back and expect zero matches."
+      }
+    },
+    "paper": "#eee7d6"
+  },
+  {
+    "id": "fieldlog",
+    "name": "Willow Fen",
+    "category": "Sync",
+    "style": "Illustrated",
+    "url": "",
+    "tags": "offline sync synchronization reconnect retry failed upload local saved queued error recovery field notes observations journal birding wildlife illustration",
+    "screens": {
+      "Mobile": {
+        "filename": "fieldlog.jpg",
+        "idea": "Confirm once that all three sightings are saved on this phone. Label each upload separately and place Retry beside the failed kingfisher alone.",
+        "check": "Hide the colors. Identify the queued duck and the uploaded heron. Retry the kingfisher twice and check that the log still has three sightings and the heron was never resent."
+      }
+    },
+    "paper": "#eee2c9"
   }
 ]
