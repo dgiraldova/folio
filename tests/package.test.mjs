@@ -13,6 +13,7 @@ const originals = [
   'availability',
   'booking',
   'checkout',
+  'destination',
   'exhibition',
   'fieldlog',
   'folioReader',
@@ -33,6 +34,27 @@ test('the standalone skill ships with the repository MIT license', () => {
   assert.match(license, /Copyright \(c\) 2026 dgiraldova/)
   assert.equal(readFileSync(join(skill, 'LICENSE'), 'utf8'), license)
   assert.match(readFileSync(join(skill, 'SKILL.md'), 'utf8'), /^license: MIT$/m)
+})
+
+test('every illustrated study records what was observed and how to use it elsewhere', () => {
+  const guide = readFileSync(new URL('../studies.md', import.meta.url), 'utf8')
+  for (const item of library) {
+    const { kind, sources, transfer } = item.research
+    assert.ok(['origin', 'revision', 'comparison'].includes(kind), item.id)
+    assert.ok(transfer.length > 45)
+    assert.ok(sources.length >= (kind === 'comparison' ? 1 : 2), item.id)
+    const hosts = new Set()
+    for (const { product, url, observed } of sources) {
+      const page = new URL(url)
+      assert.ok(product && observed.length > 25)
+      assert.equal(page.protocol, 'https:')
+      assert.equal(page.username + page.password, '')
+      hosts.add(page.hostname)
+      assert.ok(guide.includes('](' + url + ')'), url)
+    }
+    if (kind !== 'comparison') assert.ok(hosts.size >= 2)
+    assert.ok(guide.includes('screens/' + item.id + '.jpg)'))
+  }
 })
 
 test('public catalog includes only the approved standalone studies with matching JPEGs', () => {
@@ -67,6 +89,7 @@ test('search works from outside the repository and yields usable paths for every
     assert.equal(row.partial, false)
     assert.equal(dirname(row.files[row.platform]), screens)
     assert.ok(lstatSync(row.files[row.platform]).isFile())
+    assert.deepEqual(row.research, library.find((item) => item.name === row.name).research)
   }
 })
 test('agent links and decision prompts survive a skill-only install', () => {

@@ -70,7 +70,7 @@ export function rank(items, query, device = '', strict = true) {
   const records = items.map((item) => {
     const name = index(item.name)
     const labels = index(item.category, item.style)
-    const tags = index(item.tags)
+    const tags = index(item.tags, ...(item.research?.sources ?? []).map((s) => s.product))
     const prefixes = [item.name, item.category, item.style].flatMap(words)
     if (!item.custom) for (const word of [...name, ...labels, ...tags]) metadata.add(word)
     return { item, name, labels, tags, prefixes }

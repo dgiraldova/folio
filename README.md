@@ -2,14 +2,14 @@
 
 A free UI design skill for coding agents. Give it a screen, a brief or a codebase. Folio helps you decide what to show first, try different layouts and catch the generic details that make unrelated products look alike.
 
-[Install](#install) · [Browse 15 studies](#the-studies) · [Read the skill](skills/folio/SKILL.md) · [Design sources](reading-list.md) · [MIT License](LICENSE)
+[Install](#install) · [Browse 16 studies](#the-studies) · [Read the skill](skills/folio/SKILL.md) · [Product research](studies.md) · [Design sources](reading-list.md) · [MIT License](LICENSE)
 
 <p>
-  <img src="skills/folio/references/screens/landing.jpg" width="73%" alt="Rookpress workshop page pairing a linocut print with session availability and the price to reserve a seat">
-  <img src="skills/folio/references/screens/checkout.jpg" width="23.5%" alt="Briar and Bell checkout showing where a gift message exceeds the limit">
+  <img src="skills/folio/references/screens/destination.jpg" width="73%" alt="Headway previewing Victoria Park on the front of a bus and an abbreviated label on its narrower side sign">
+  <img src="skills/folio/references/screens/fieldlog.jpg" width="23.5%" alt="Willow Fen showing a saved note, a local recording and a retry for that attachment">
 </p>
 
-A print studio can show what a student will make. A florist can show exactly which four characters will not fit on a gift card. Both screens put the deciding detail where the visitor needs it. They look different because the material is different.
+The front of a bus has room for the full destination. The side sign is 40 columns short. A birder has uploaded a note, but the attached recording is still on the phone. Both examples teach the same design decision. Show exactly which part needs changing and preserve what already works.
 
 ## Install
 
@@ -42,10 +42,11 @@ Use your agent's invocation syntax if it differs from Codex. Supply the actual s
 
 ## The studies
 
-Each fictional example pairs an original image with [a design decision and a way to test it](skills/folio/references/library.mjs). Use the relationship in your product's own visual language.
+Each fictional example pairs an original image with [a design decision and a way to test it](skills/folio/references/library.mjs). Read the [product notes for every study](studies.md) to see what changed after research. The **comparison** label marks screens reviewed after they were designed. **Revision** and **origin** identify products that informed a redesign or a new screen.
 
 | Web | What to inspect |
 | --- | --- |
+| [Headway](skills/folio/references/screens/destination.jpg) | Proof the same destination at two physical widths. Shorten only the side sign. |
 | [Parallax](skills/folio/references/screens/availability.jpg) | Preview three available lenses at a nearby branch while preserving every other filter. |
 | [Pedalfinch](skills/folio/references/screens/pricing.jpg) | Compare one bike ride with a day pass, including the unlock fee. |
 | [Rookpress](skills/folio/references/screens/landing.jpg) | Show the result of a workshop next to available dates. |
@@ -55,11 +56,11 @@ Each fictional example pairs an original image with [a design decision and a way
 
 | Mobile | What to inspect |
 | --- | --- |
-| [Willow Fen](skills/folio/references/screens/fieldlog.jpg) | Reassure a birder that every sighting is saved and show which upload needs a retry. |
+| [Willow Fen](skills/folio/references/screens/fieldlog.jpg) | Distinguish an uploaded note from the one audio attachment still on the phone. |
 | [Briar & Bell](skills/folio/references/screens/checkout.jpg) | Keep valid entries intact while correcting a message. |
 | [Ondine Studio](skills/folio/references/screens/booking.jpg) | Distinguish selected, available and full classes. |
 | [Montella](skills/folio/references/screens/ticket.jpg) | Keep each train time with the right station. |
-| [Hillfold](skills/folio/references/screens/trail.jpg) | Link a route illustration to the elevation profile. |
+| [Hillfold](skills/folio/references/screens/trail.jpg) | Trace the same pass on a contour map and an elevation profile. |
 | [Splitlane](skills/folio/references/screens/interval.jpg) | Pair the active interval with what comes next. |
 | [Alder Press](skills/folio/references/screens/folioReader.jpg) | Preserve a reader's place through an interruption. |
 | [Evenfall](skills/folio/references/screens/nightfall.jpg) | Show which day an overnight schedule ends. |
@@ -80,6 +81,8 @@ node skills/folio/scripts/find.mjs "compare pricing" --web --limit 1
 node skills/folio/scripts/find.mjs "checkout error" --mobile --json
 node skills/folio/scripts/find.mjs "no results" --web
 node skills/folio/scripts/find.mjs "offline sync" --mobile
+node skills/folio/scripts/find.mjs "PTD Blueprinter" --web
+node skills/folio/scripts/find.mjs "Merlin Sound ID" --mobile --json
 node skills/folio/scripts/find.mjs --all
 node skills/folio/scripts/review.mjs path/to/ui
 node --test tests/*.test.mjs
@@ -87,7 +90,7 @@ node --test tests/*.test.mjs
 
 Search reports missing terms on partial results. The read-only scanner points to source lines and suggests manual checks for vague promises, audience claims, label and focus issues, click targets and transitions. Some wording checks rely on English. Inspect the rendered screen before acting on a flag. Folio cannot determine who made a design or certify accessibility.
 
-See the [craft guide](skills/folio/references/craft.md) for practical checks and a worked example. The [source notes](reading-list.md) explain how ten design projects informed Folio's approach.
+See the [craft guide](skills/folio/references/craft.md) for practical checks and a worked example. The [source notes](reading-list.md) explain how other design projects informed Folio's approach.
 
 ## License
 

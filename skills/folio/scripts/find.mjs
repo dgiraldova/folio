@@ -40,6 +40,7 @@ function main() {
     idea: screen.idea,
     check: screen.check,
     source: item.url || 'Original Folio study',
+    research: item.research,
     files: Object.fromEntries(
       Object.entries(item.screens).map(([device, s]) => [
         device,
@@ -56,7 +57,15 @@ function main() {
     )
     if (r.partial)
       console.log('Partial match · missing ' + r.missing.map((word) => '“' + word + '”').join(', '))
-    console.log([r.files[r.platform], r.idea, r.check, r.source, ''].join('\n'))
+    console.log([r.files[r.platform], r.idea, r.check, r.source].join('\n'))
+    if (r.research) {
+      const label = { comparison: 'Compared after design', revision: 'Informed the revision', origin: 'Informed the design' }
+      console.log(label[r.research.kind])
+      for (const { product, observed, url } of r.research.sources)
+        console.log('  ' + product + ' — ' + observed + ' ' + url)
+      console.log('Try elsewhere — ' + r.research.transfer)
+    }
+    console.log()
   }
 }
 

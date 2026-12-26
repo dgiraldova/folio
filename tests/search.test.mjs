@@ -140,6 +140,11 @@ test('the local catalogue exposes expected categories and variants', () => {
     ['empty state filters', 'Search'],
     ['mobile offline sync', 'Sync'],
     ['retry failed upload', 'Sync'],
+    ['PTD Blueprinter', 'Editor'],
+    ['destination sign', 'Editor'],
+    ['Merlin Sound ID', 'Sync'],
+    ['Readwise Reader', 'Reading'],
+    ['Capital Bikeshare', 'Pricing'],
   ]) {
     const [first] = rank(library, query)
     assert.equal(first?.item.category, category, query)
@@ -147,6 +152,21 @@ test('the local catalogue exposes expected categories and variants', () => {
     if (query.startsWith('mobile')) assert.equal(first.platform, 'Mobile')
   }
   assert.deepEqual(rank(library, 'ecommerce'), rank(library, 'e-commerce'))
+})
+
+test('a source search distinguishes later comparisons from sources used during design', () => {
+  for (const [source, name, kind] of [
+    ['Merlin Sound ID', 'Willow Fen', 'revision'],
+    ['Typographics', 'Faltwerk', 'comparison'],
+    ['PTD Blueprinter', 'Headway', 'origin'],
+  ]) {
+    const [row] = JSON.parse(find(source, '--json', '--limit', '1'))
+    assert.equal(row.name, name)
+    assert.equal(row.partial, false)
+    assert.equal(row.research.kind, kind)
+    assert.ok(row.research.sources.some((s) => s.product === source))
+    assert.ok(find(source, '--limit', '1').includes(row.research.transfer))
+  }
 })
 
 test('CLI lists missing terms in text and JSON, and never returns device-only fallback matches', () => {

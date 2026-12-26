@@ -1,4 +1,4 @@
-# Ten design methods in Folio
+# Design methods in Folio
 
 [Algo Insights’ Coding Nexus article](https://medium.com/coding-nexus/10-skills-that-kill-ai-slop-and-make-your-ui-designs-look-professional-6108f69d72bb) pointed us to these ten projects. We checked their own public guides. The table connects each source to a decision in Folio and an exercise you can run independently. The [skill](skills/folio/SKILL.md), [design review guide](skills/folio/references/craft.md) and [task questions](skills/folio/references/tasks.mjs) work offline. These are Folio’s own instructions. No third-party skills, hooks, accounts or external services are needed.
 
@@ -14,6 +14,14 @@
 | [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better/blob/main/skills/make-interfaces-feel-better/SKILL.md) | Check optical alignment, hit areas and how neighboring elements move during updates. | Keep the play glyph small, enlarge its target and check that it never overlaps the adjacent stop control. |
 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/SKILL.md) | Choose checks by the user’s goal and platform. Include non-color cues on data views. | View an inventory report in grayscale. Find low stock, zero stock and unavailable data. |
 | [Stageshow](https://github.com/benjitaylor/skills/blob/main/stageshow/SKILL.md) | Compose a product demonstration around a visible action and result. Keep staged states distinct from working behavior. | Depict selecting a layer, changing its color and previewing the result. Inspect the still at its final size. |
+
+## From product research to a design
+
+[UX Writing by kinantid](https://github.com/kinantid/skills/blob/main/skills/ux-writing/SKILL.md) asks writers to substantiate what the product did. [Anthropic’s Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) looks to the subject for its visual identity. [Impeccable](https://impeccable.style/docs/) separates visual critique from implementation checks. These tests can produce different answers on the same screen.
+
+The first Willow Fen looked like a bird guide, but the landscape could not tell someone what to retry. [iNaturalist](https://help.inaturalist.org/en/support/solutions/articles/151000192921-how-to-make-an-observation) distinguishes saving from sharing. [Merlin](https://support.ebird.org/en/support/solutions/articles/48001185783-sound-id) displays a sound’s frequency pattern over time. The revised study uses a fictional recording as its main visual. The note succeeded, the clip failed, and only the clip gets a retry. A static review can establish whether that distinction is legible. Testing duplicate uploads needs working software.
+
+For Headway, the [award listing](https://websitedesignawards.com/site/klim-type-foundry) led to the [Klim Söhne specimen](https://klim.co.nz/fonts/soehne/), its glyphs and its connection to transit signage. The constraint came from [Blueprinter](https://www.publictransitdata.net/en/ptd-blueprinter/) and the [HELEN manual](https://mb-web.co.uk/themanual.pdf#page=6). Both panels use original dot lettering. The narrower fictional sign tests whether the full word can stay on the front while the side uses a local abbreviation.
 
 ## When the advice disagrees
 
