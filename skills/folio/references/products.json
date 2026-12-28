@@ -129,19 +129,19 @@
     "kind": "Guide",
     "tags": "audio podcast media player swipe pagination gestures ios",
     "observed": "Dots below the episode artwork signal two neighboring panes. Swiping between them reveals playback effects on the left and episode notes on the right.",
-    "checked": "2026-12-26"
+    "checked": "2026-12-28"
   },
   {
     "id": "source-be-my-eyes-photo-description-follow-up",
     "name": "Be My Eyes",
-    "title": "Photo description follow-up",
+    "title": "Choose a way to get visual help",
     "url": "https://apps.apple.com/za/app/be-my-eyes/id905177575",
     "platform": "Mobile",
     "category": "Mobile apps",
     "kind": "Store listing",
-    "tags": "accessibility vision camera photo chat questions assistive",
-    "observed": "After a photo receives an initial description, the user can ask questions about specific details in the same chat.",
-    "checked": "2026-12-26"
+    "tags": "accessibility vision camera photo chat questions assistive volunteer call directory support",
+    "observed": "The listing offers three ways to get help. Users can send a photo and ask about it, call a volunteer or contact a company through the service directory.",
+    "checked": "2026-12-28"
   },
   {
     "id": "source-nequi-savings-pocket-setup",
@@ -309,7 +309,7 @@
     "kind": "Guide",
     "tags": "accessibility transcription speech foldable android captions conversation",
     "observed": "On a foldable phone propped on a table, dual mode displays the same live transcript on both sides for people facing each other.",
-    "checked": "2026-12-26"
+    "checked": "2026-12-28"
   },
   {
     "id": "source-earth-nullschool-weather-layers-and-projections",
@@ -943,9 +943,9 @@
     "platform": "Web",
     "category": "Latin America",
     "kind": "Site",
-    "tags": "colombia medellin metro transit stations horarios transporte estaciones accesibilidad timetable transfers",
-    "observed": "The station list follows the line from south to north. Each stop groups accessibility features with first and last trains by direction.",
-    "checked": "2026-12-26"
+    "tags": "colombia medellin metro transit stations horarios transporte estaciones accesibilidad timetable transfers ascensor escaleras accessibility lift",
+    "observed": "The 21 stations run south to north. La Estrella lists a lift and stairs above departure times. Sabaneta splits first and last trains by destination.",
+    "checked": "2026-12-28"
   },
   {
     "id": "source-pinbus-bogota-to-medellin-bus-departures",
@@ -1486,5 +1486,137 @@
     "tags": "museum art gallery collection filters search metadata images sort",
     "observed": "An image grid sits below classification and date controls. A search within classifications lets visitors narrow a large facet before choosing.",
     "checked": "2026-12-26"
+  },
+  {
+    "id": "source-desmos-audio-trace",
+    "name": "Desmos",
+    "title": "Trace a curve by ear",
+    "url": "https://www.desmos.com/graphingshortcuts",
+    "platform": "Web",
+    "category": "Professional tools",
+    "kind": "Guide",
+    "tags": "accessibility accessible keyboard chart graph data sonification sound math education points audio trace coordinates navigation shortcuts",
+    "observed": "In Audio Trace, arrow keys step through points and Tab jumps to the next point of interest. X and Y speak the two coordinates separately.",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "source-tableau-cloud-navigate-marks",
+    "name": "Tableau Cloud",
+    "title": "Explore groups of points",
+    "url": "https://help.tableau.com/current/pro/desktop/en-us/viz_navigation.htm",
+    "platform": "Web",
+    "category": "Professional tools",
+    "kind": "Guide",
+    "tags": "accessible accessibility keyboard chart graph data navigation focus screen reader scatter plot group marks map",
+    "observed": "On a scatter plot, arrow keys focus a group of marks. Enter moves inside the group. With the chart focused, Shift+Enter opens View Data.",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "source-power-bi-screen-reader-table",
+    "name": "Power BI",
+    "title": "Read a chart as a table",
+    "url": "https://learn.microsoft.com/pt-br/power-bi/explore-reports/desktop-accessibility-consuming-tools",
+    "platform": "Desktop",
+    "category": "Professional tools",
+    "kind": "Guide",
+    "tags": "brasil português acessibilidade leitor de tela tabela mostrar dados gráfico teclado relatório accessible accessibility chart data keyboard screen reader table shortcut report dashboard",
+    "observed": "Microsoft documents two ways to open Show Data. Alt+Shift+F11 opens an HTML table for screen readers. The chart header command with the same name lacks that support.",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "source-ons-time-series-filters",
+    "name": "Office for National Statistics",
+    "title": "Change the view of a time series",
+    "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23",
+    "platform": "Web",
+    "category": "Professional tools",
+    "kind": "Site",
+    "tags": "uk ons inflation cpi statistics public data chart table graph time series filters date range download export csv",
+    "observed": "We chose Quarter and Last 5 years on the CPI chart. Switching to Table showed quarterly rows. Both filters stayed selected when we returned to Chart.",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "source-nvda-elements-list",
+    "name": "NVDA",
+    "title": "Find a heading or control",
+    "url": "https://api.nvaccess.org/releases/2026.1/documentation/en/userGuide.html#ElementsList",
+    "platform": "Desktop",
+    "category": "Professional tools",
+    "kind": "Guide",
+    "tags": "australia windows accessibility screen reader keyboard document search form fields heading links landmark navigation filter focus browse mode",
+    "observed": "In browse mode, NVDA+F7 lists page elements by type. Readers can filter links by text, then choose whether to move to a link or activate it.",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "source-audacity-label-navigation",
+    "name": "Audacity",
+    "title": "Jump between audio labels",
+    "url": "https://manual.audacityteam.org/man/navigation_tips.html",
+    "platform": "Desktop",
+    "category": "Professional tools",
+    "kind": "Guide",
+    "tags": "audio edit waveform playback timeline keyboard navigation skip marker label track focus region shortcut",
+    "observed": "With a label track focused, Tab opens the next label for editing. During playback, Alt+Left or Alt+Right jumps to a label and keeps playing. Mac uses Option.",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "source-magnifier-door-detection",
+    "name": "Apple Magnifier",
+    "title": "Set a distance cue for a door",
+    "url": "https://support.apple.com/ja-jp/guide/iphone/iph35c335575/27/ios/27",
+    "platform": "Mobile",
+    "category": "Mobile apps",
+    "kind": "Guide",
+    "tags": "日本 拡大鏡 ドア 検出 音程距離 距離 読み上げ 触覚 japan ios iphone accessibility low vision audio pitch feedback haptics speech camera distance threshold door detection",
+    "observed": "On supported iPhones, the tone rises in pitch when a door is closer than the distance you set. Speech can announce the distance too.",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "source-magnifier-point-and-speak",
+    "name": "Apple Magnifier",
+    "title": "Read the label near a fingertip",
+    "url": "https://support.apple.com/ja-jp/guide/iphone/iph29dbe3fb6/ios",
+    "platform": "Mobile",
+    "category": "Mobile apps",
+    "kind": "Guide",
+    "tags": "日本 拡大鏡 指差し読み上げ 指先 テキスト 検出 読み上げ japan ios iphone accessibility low vision point speak text recognition speech camera outline",
+    "observed": "Point and Speak lets the reader choose text above or below their fingertip. An optional colored outline marks the text being pointed at.",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "source-google-maps-walking-guidance",
+    "name": "Google Maps",
+    "title": "Hear the distance to a turn",
+    "url": "https://support.google.com/maps/answer/6396990?co=GENIE.Platform%3DAndroid&hl=es-419",
+    "platform": "Mobile",
+    "category": "Mobile apps",
+    "kind": "Guide",
+    "tags": "español accesibilidad peatones navegación indicaciones por voz detalladas distancia giro android walking directions audio guidance voice accessibility distance pedestrian navigation",
+    "observed": "Under walking options, people can turn on detailed voice guidance to hear how far it is to the next turn.",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "source-vlibras-text-translation",
+    "name": "VLibras Widget",
+    "title": "Choose text to translate into Libras",
+    "url": "https://www.vlibras.gov.br/doc/widget/functionalities/text-translation.html",
+    "platform": "Web",
+    "category": "Latin America",
+    "kind": "Guide",
+    "tags": "brasil português libras tradução de texto sinais acessibilidade seleção brazil sign language translation accessibility hover highlight text selection",
+    "observed": "Hovering over a text element highlights what the widget can translate. A left click starts the translation into Brazilian Sign Language.",
+    "checked": "2026-12-28"
+  },
+  {
+    "id": "source-vlibras-regional-dictionary",
+    "name": "VLibras Widget",
+    "title": "Choose a regional sign dictionary",
+    "url": "https://www.vlibras.gov.br/doc/widget/functionalities/regionalism.html",
+    "platform": "Web",
+    "category": "Latin America",
+    "kind": "Guide",
+    "tags": "brasil português libras tradução sinais região regionalismo dicionário acessibilidade brazil sign language translation accessibility regional settings dictionary fallback localization",
+    "observed": "The flag under Regionalismo lets readers pick a region. If that region’s dictionary lacks a sign, the widget checks the national dictionary.",
+    "checked": "2026-12-28"
   }
 ]

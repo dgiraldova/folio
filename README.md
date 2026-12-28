@@ -38,6 +38,7 @@ Give the agent a screenshot, a brief or access to the relevant code. State the c
 | Goal | Prompt |
 | --- | --- |
 | Research | Use $folio to compare how two mobile apps handle offline use. Cite the original sources and separate documented behavior from what you could test. |
+| Review | Use $folio to check whether I can find the same figure on a chart and in its table. [Try the example with real data](reading-list.md#can-you-find-the-same-value-two-ways). |
 | Mock up | Use $folio to sketch two phone layouts for the same workshop calendar. Keep the classes and prices identical. Mockups only. |
 | Improve | Use $folio to make the selected month’s total traceable to its transactions. Keep our design system. |
 | Build | Use $folio to build an order list with our existing components. Check a failed load, an empty search and returning from an order. |
@@ -73,6 +74,8 @@ Run these from a repository checkout. From an installed skill folder, omit `skil
 node skills/folio/scripts/find.mjs --real "departures"
 node skills/folio/scripts/find.mjs --real "offline" --mobile --json
 node skills/folio/scripts/find.mjs --real "timeline" --desktop
+node skills/folio/scripts/find.mjs --real "keyboard chart"
+node skills/folio/scripts/find.mjs --real "dicionário regional" --web
 node skills/folio/scripts/find.mjs "bike fare" --web
 node skills/folio/scripts/review.mjs path/to/ui
 ```

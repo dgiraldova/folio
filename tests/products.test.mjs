@@ -50,6 +50,13 @@ test('product searches work across languages, evidence types and devices without
     ['offline train', '--mobile', 'Where is my Train', 'Store listing'],
     ['timeline', '--desktop', 'Krita', 'Guide'],
     ['booking calendar', '--web', 'The Legian Tokyo', 'Site'],
+    ['audio trace', '--web', 'Desmos', 'Guide'],
+    ['scatter plot', '--web', 'Tableau Cloud', 'Guide'],
+    ['leitor de tela', '--desktop', 'Power BI', 'Guide'],
+    ['time series filters', '--web', 'Office for National Statistics', 'Site'],
+    ['heading filter', '--desktop', 'NVDA', 'Guide'],
+    ['audio label', '--desktop', 'Audacity', 'Guide'],
+    ['voz peatones', '--mobile', 'Google Maps', 'Guide'],
   ]) {
     const hits = find(terms, flag)
     assert.ok(hits.some(r => r.name === name && r.kind === kind), terms)
@@ -60,4 +67,15 @@ test('product searches work across languages, evidence types and devices without
   assert.deepEqual(find('mobile booking', '--desktop'), [])
   assert.deepEqual(find('desktop timeline'), find('timeline', '--desktop'))
   assert.throws(() => execFileSync(process.execPath, [cli, '--real', '--mobile', '--desktop'], { stdio: 'ignore' }))
+})
+
+test('local and English searches distinguish tasks in the same product', () => {
+  for (const [local, english, id] of [
+    ['ドア 距離', 'door detection', 'source-magnifier-door-detection'],
+    ['指差し読み上げ', 'point speak', 'source-magnifier-point-and-speak'],
+    ['tradução texto', 'text selection', 'source-vlibras-text-translation'],
+    ['dicionário regional', 'regional dictionary', 'source-vlibras-regional-dictionary'],
+  ]) {
+    for (const query of [local, english]) assert.equal(find(query)[0]?.id, id, query)
+  }
 })

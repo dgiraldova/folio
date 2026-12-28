@@ -25,6 +25,8 @@ Folio pairs an offline index with a [review method](craft.md). The projects belo
 
 We later added [UX Writing by kinantid](https://github.com/kinantid/skills/blob/main/skills/ux-writing/SKILL.md). Its influence is clearest in status messages. A local draft can be saved while a public page still shows the previous version. Say which of those events actually happened.
 
+[Addy Osmani’s Accessibility skill](https://github.com/addyosmani/web-quality-skills/blob/main/skills/accessibility/SKILL.md) pairs keyboard testing with inspection of the accessibility tree. Compare [Vercel’s focus checks](https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/references/command.md) with [Power BI’s Show Data guide](https://learn.microsoft.com/pt-br/power-bi/explore-reports/desktop-accessibility-consuming-tools). Open a table from the chart menu and again by shortcut. Check the row and column names exposed by each route and where focus returns.
+
 ## Early website references
 
 These 34 pages informed Folio’s first collection. They are grouped by what we went there to study. Sites change, and the links open the current pages. The notes describe what to look for, without redistributing screenshots. This list is separate from the searchable product index.
