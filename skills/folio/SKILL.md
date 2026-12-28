@@ -63,3 +63,7 @@ Inspect the rendered design when available. For implementation, test the main pa
 For source review, optionally run `node scripts/review.mjs /path/to/ui` from this skill directory. Resolve the user's project paths before changing directories. The read-only scanner flags literal cues. Verify them visually. A clean scan cannot establish originality, accessibility or authorship.
 
 Lead with the requested result. For a critique, locate each problem, explain its consequence, propose a specific change and give a way to check it. Distinguish observed defects, hypotheses and taste. Name what to preserve, any important tradeoff and what remains untested.
+
+## Credits
+
+See [references and credits](references/credits.md) for the websites, design skills and original guides that informed Folio.

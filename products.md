@@ -1,5 +1,7 @@
 # Real product references
 
+[Folio](README.md) · [How we use references](reading-list.md) · [Design skills and websites](skills/folio/references/credits.md) · [Study gallery](studies.md)
+
 124 pages from 114 products and services. The notes describe what a public site, first-party guide or official store listing shows. We haven’t tested each interaction. See the [source data](skills/folio/references/products.json) for review dates and search terms.
 
 Search the notes offline from the repository root with `node skills/folio/scripts/find.mjs --real "filters"`. For a wider search, see [where to find more examples](skills/folio/references/discovery.md).

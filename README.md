@@ -1,108 +1,86 @@
 # Folio
 
-A free UI design skill for coding agents. Give it a screen, a brief or a codebase. Folio helps you decide what to show first, try different layouts and catch the generic details that make unrelated products look alike.
+**A free UI design skill for coding agents.** Find real interfaces by task, see how they handle a decision, and use that evidence to design or review your own screen.
 
-[Install](#install) · [Real products](products.md) · [Find more sources](skills/folio/references/discovery.md) · [Browse 15 studies](#the-studies) · [Read the skill](skills/folio/SKILL.md) · [Product research](studies.md) · [Design sources](reading-list.md) · [MIT License](LICENSE)
+[Install](#install) · [Browse real products](products.md) · [Study gallery](studies.md) · [References and credits](skills/folio/references/credits.md) · [MIT license](LICENSE)
 
 <p>
-  <img src="skills/folio/references/screens/destination.jpg" width="73%" alt="Headway previewing Victoria Park on the front of a bus and an abbreviated label on its narrower side sign">
-  <img src="skills/folio/references/screens/trail.jpg" width="23.5%" alt="Hillfold marking Juniper Pass on both the route map and the elevation profile">
+  <a href="studies.md#headway"><img src="skills/folio/references/screens/destination.jpg" width="73%" alt="Headway showing Victoria Park on a bus front sign and an abbreviated version on the narrower side sign"></a>
+  <a href="studies.md#hillfold"><img src="skills/folio/references/screens/trail.jpg" width="23.5%" alt="Hillfold marking Juniper Pass on a contour map and on an elevation profile"></a>
 </p>
 
-The front of a bus has room for the full destination. The side sign is 40 columns short. A hiker needs to locate the same pass on a map and an elevation profile. Both designs keep a fixed point of reference as the view changes.
-
-## Start with real products
-
-[Browse the product directory](products.md) for direct links to existing sites, first-party guides and official app listings. Each entry names the task and describes one decision you can inspect. The directory also groups related pages from the same product. Try comparing how [NTS Radio handles discovery](https://www.nts.live/explore) with [its broadcast schedule](https://www.nts.live/schedule).
-
-Ask **“Use $folio to find real examples of booking a time when availability changes. Compare the information people get before choosing. Link the original sources. No mockups.”**
-
-Search the notes offline using `--real`. Opening the original pages requires internet access. The [discovery guide](skills/folio/references/discovery.md) suggests places to look when the index lacks a good match. This collection includes links and original notes only. The illustrated studies are a separate collection of fictional exercises.
+*Two original Folio studies.* [Headway](studies.md#headway) asks how much of a destination fits on a bus sign. [Hillfold](studies.md#hillfold) asks how a hiker can find the same pass on a map and a chart. Select either image to see the research behind it.
 
 ## Install
 
-In **Codex**, send this [installer](https://github.com/openai/skills#installation) prompt, then open a new session.
-
-```text
-$skill-installer install https://github.com/dgiraldova/folio/tree/main/skills/folio
-```
-
-Or use the [Skills CLI](https://github.com/vercel-labs/skills) from your project and select a supported agent.
+With the [Skills CLI](https://github.com/vercel-labs/skills), run this in your project and select the agent you use.
 
 ```sh
 npx skills add dgiraldova/folio --skill folio
 ```
 
-For a manual install, [download the latest skill ZIP](https://github.com/dgiraldova/folio/releases/latest/download/folio.zip) and extract its `folio/` folder to your agent's skills directory. In a Codex project, the result should be `.agents/skills/folio/SKILL.md`, with `LICENSE`, `agents/`, `references/` and `scripts/` beside it. Keep any customized copy separate.
+**Using Codex?** Send this to the [skill installer](https://github.com/openai/skills#installation), then open a new session.
 
-The instructions and images need no build step or API key. The optional search and review scripts use only Node.js 22+ built-ins. They run locally. Your agent's own service and data settings still apply.
+```text
+$skill-installer install https://github.com/dgiraldova/folio/tree/main/skills/folio
+```
+
+**Manual install.** [Download folio.zip](https://github.com/dgiraldova/folio/releases/latest/download/folio.zip) and extract the whole `folio/` folder into your agent’s skills directory. In a Codex project the entry point is `.agents/skills/folio/SKILL.md`.
+
+The skill works without a build step or a Folio API key. The optional local tools use Node.js 22 or newer. Opening external product pages requires internet access.
 
 ## Try it
 
-| Goal | Example prompt |
-| --- | --- |
-| Explore | Use $folio to design two directions for our workshop calendar. Use the same classes and prices. Show both at phone size. Mockups only. |
-| Improve | Use $folio to simplify this expense report. Preserve our design system. Make it possible to trace the selected month's total to its transactions. |
-| Review | Use $folio to review the checkout screenshot. What might a shopper misunderstand before paying? Rank the issues and suggest a test for each. Leave the files alone. |
-| Build | Use $folio to build a searchable order list with our existing components. Check returning from a detail view, no matches and a failed load. |
+> Use $folio to review our booking screen. Find two real products that show when a reservation ends. Link the examples, tell me which approach fits our customers, and flag one thing we should test. Leave the app unchanged.
 
-Use your agent's invocation syntax if it differs from Codex. Supply the actual screen, constraints and approved copy when you have them. A brief can be a few sentences and your own screenshots.
+Give the agent a screenshot, a brief or access to the relevant code. State the constraints that should survive the redesign. Use your agent’s own invocation syntax if it differs from Codex.
+
+| Goal | Prompt |
+| --- | --- |
+| Research | Use $folio to compare how two mobile apps handle offline use. Cite the original sources and separate documented behavior from what you could test. |
+| Mock up | Use $folio to sketch two phone layouts for the same workshop calendar. Keep the classes and prices identical. Mockups only. |
+| Improve | Use $folio to make the selected month’s total traceable to its transactions. Keep our design system. |
+| Build | Use $folio to build an order list with our existing components. Check a failed load, an empty search and returning from an order. |
+
+## How a reference changes a design
+
+A timer asks how many minutes you want. A person heading into a meeting may know only when they have to leave.
+
+[Pinbus](https://pinbus.com/pasajes-de-bus/bogota-medellin) shows departures, durations and arrivals together. Apply that idea to the timer. At 9:41, show **30 min → 10:11** and **45 min → 10:26** in the list of options. Someone with a 10:15 meeting can choose without trying each setting.
+
+[See how we used product evidence](reading-list.md) · [Read the skill](skills/folio/SKILL.md) · [Open the review guide](skills/folio/references/craft.md)
+
+## References and credits
+
+[Uizze](https://uizze.com/) inspired Folio’s search by task. [Impeccable](https://impeccable.style/docs/), [Taste Skill](https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md) and [Anthropic’s Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) helped shape the design checks. The full credits link to each author’s guidance and explain what we took from it.
+
+| Collection | What you’ll find |
+| --- | --- |
+| [Design skills](skills/folio/references/credits.md#design-skills) | The original skills, guides and a practical check for each approach. |
+| [Early website references](skills/folio/references/credits.md#early-website-references) | The 34 pages behind Folio’s first collection, grouped by design question. |
+| [Real products](products.md) | Searchable observations from product sites, official guides and store listings. Each entry links to the original. |
+| [Discovery guide](skills/folio/references/discovery.md) | Places to find more examples of flows, typography, motion and editorial design. |
 
 ## The studies
 
-Each fictional example pairs an original image with [a design decision and a way to test it](skills/folio/references/library.mjs). Read the [product notes for every study](studies.md) to see what changed after research. The **comparison** label marks screens reviewed after they were designed. **Revision** and **origin** identify products that informed a redesign or a new screen.
-
-| Web | What to inspect |
-| --- | --- |
-| [Headway](skills/folio/references/screens/destination.jpg) | Proof the same destination at two physical widths. Shorten only the side sign. |
-| [Parallax](skills/folio/references/screens/availability.jpg) | Preview three available lenses at a nearby branch while preserving every other filter. |
-| [Pedalfinch](skills/folio/references/screens/pricing.jpg) | Compare one bike ride with a day pass, including the unlock fee. |
-| [Rookpress](skills/folio/references/screens/landing.jpg) | Show the result of a workshop next to available dates. |
-| [Sprigbook](skills/folio/references/screens/ledger.jpg) | Reconcile a monthly chart with transactions. |
-| [Hohlraum](skills/folio/references/screens/records.jpg) | Keep prices and formats easy to compare under varied artwork. |
-| [Faltwerk](skills/folio/references/screens/exhibition.jpg) | Carry a poster's identity into a readable event timetable. |
-
-| Mobile | What to inspect |
-| --- | --- |
-| [Briar & Bell](skills/folio/references/screens/checkout.jpg) | Keep valid entries intact while correcting a message. |
-| [Ondine Studio](skills/folio/references/screens/booking.jpg) | Distinguish selected, available and full classes. |
-| [Montella](skills/folio/references/screens/ticket.jpg) | Keep each train time with the right station. |
-| [Hillfold](skills/folio/references/screens/trail.jpg) | Trace the same pass on a contour map and an elevation profile. |
-| [Splitlane](skills/folio/references/screens/interval.jpg) | Pair the active interval with what comes next. |
-| [Alder Press](skills/folio/references/screens/folioReader.jpg) | Preserve a reader's place through an interruption. |
-| [Evenfall](skills/folio/references/screens/nightfall.jpg) | Show which day an overnight schedule ends. |
-| [Hourmark](skills/folio/references/screens/timeUse.jpg) | Read daily values against a weekly breakdown. |
-
-## A review you can reproduce
-
-Open [the bike fare comparison](skills/folio/references/screens/pricing.jpg). At 75 minutes the single fare is $1 + 75 × $0.15 = $12.25. The day pass costs $10. The action names the selected pass.
-
-Try **59, 60 and 61 minutes**. The single fare moves from $9.85 to $10.00 to $10.15. At the tie the savings message should disappear. After the crossover, check that the interface respects the rider's selection. The screenshot shows one state. Those transitions need a working prototype to test.
+[Browse the illustrated studies](studies.md) to see the original exercises, their sources and a test for each screen. The notes distinguish research that informed the first sketch, evidence that led to a revision and comparisons made after the fact. The product directory contains links and written observations. All images in the public skill are Folio’s own fictional studies.
 
 ## Local tools
 
-Run these commands from a checkout of this repository. Replace `path/to/ui` with a file or directory you intend to inspect.
+Run these from a repository checkout. From an installed skill folder, omit `skills/folio/`. Replace `path/to/ui` with your file or directory.
 
 ```sh
-node skills/folio/scripts/find.mjs --real "booking calendar"
-node skills/folio/scripts/find.mjs --real "arriendo" --web
+node skills/folio/scripts/find.mjs --real "departures"
 node skills/folio/scripts/find.mjs --real "offline" --mobile --json
 node skills/folio/scripts/find.mjs --real "timeline" --desktop
-node skills/folio/scripts/find.mjs --real --all
-node skills/folio/scripts/find.mjs "compare pricing" --web --limit 1
-node skills/folio/scripts/find.mjs "checkout error" --mobile --json
-node skills/folio/scripts/find.mjs "no results" --web
-node skills/folio/scripts/find.mjs "PTD Blueprinter" --web
-node skills/folio/scripts/find.mjs "Readwise Reader" --mobile --json
-node skills/folio/scripts/find.mjs --all
+node skills/folio/scripts/find.mjs "bike fare" --web
 node skills/folio/scripts/review.mjs path/to/ui
-node --test tests/*.test.mjs
 ```
 
-`--real` requires all search terms. Study searches report missing terms on partial results. The read-only scanner points to source lines and suggests manual checks for vague promises, audience claims, label and focus issues, click targets and transitions. Some wording checks rely on English. Inspect the rendered screen before acting on a flag. Folio cannot determine who made a design or certify accessibility.
+`--real` searches product records and requires every search term. Without it, the command searches illustrated studies and identifies missing terms on partial matches. Add `--all` to see all matches. Both tools run locally.
 
-See the [craft guide](skills/folio/references/craft.md) for practical checks and a worked example. The [source notes](reading-list.md) explain how other design projects informed Folio's approach.
+The reviewer points to potential issues in source code. Verify them on the rendered screen. A clean scan cannot establish who made a design or certify accessibility.
 
 ## License
 
-The [MIT License](LICENSE) covers Folio and its original studies. See the [usage notes](USAGE.md) for the scope. The other design skills are credited in the source notes and are optional.
+Folio’s instructions, code and original studies are available under the [MIT license](LICENSE). [Usage notes](USAGE.md) explain the scope. Linked projects retain their own terms.
